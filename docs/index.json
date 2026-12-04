@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "01M75R8SQP0Q2DKGWGG8BBTBWT",
+      "slug": "2026-11-18",
+      "title": "The Amuse-Bouche: Sushi (and Spam!) returns to DTLV",
+      "date": "2026-11-18",
+      "preview": "Tasty oysters. Thanksgiving meals. Juicy gossip.",
+      "path": "editions/2026-11-18.html"
+    },
+    {
       "id": "01M73M2RYB7TS8EF05DRKGGPEV",
       "slug": "2026-11-11",
       "title": "The Amuse-Bouche: Goodbye Aloha, Hello $$$$ushi",
@@ -337,5 +345,5 @@
       "path": "editions/2026-01-28.html"
     }
   ],
-  "updated": "2026-11-27T22:41:33+00:00"
+  "updated": "2026-12-04T21:59:38+00:00"
 }
