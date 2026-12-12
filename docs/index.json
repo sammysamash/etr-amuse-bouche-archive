@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "01M87M5PS00CSTTPQW8VZJ1X8F",
+      "slug": "2026-11-25",
+      "title": "The Amuse-Bouche: Eat. Drink. Shop. Repeat.",
+      "date": "2026-11-25",
+      "preview": "Last minute Turkey Day dining, a dim sum dish. and staff thank-yous.",
+      "path": "editions/2026-11-25.html"
+    },
+    {
       "id": "01M75R8SQP0Q2DKGWGG8BBTBWT",
       "slug": "2026-11-18",
       "title": "The Amuse-Bouche: Sushi (and Spam!) returns to DTLV",
@@ -345,5 +353,5 @@
       "path": "editions/2026-01-28.html"
     }
   ],
-  "updated": "2026-12-04T21:59:38+00:00"
+  "updated": "2026-12-12T07:03:56+00:00"
 }
