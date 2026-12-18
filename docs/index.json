@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "01M8818QBXNMVZB8RHZ9WQC2E7",
+      "slug": "2026-12-02",
+      "title": "The Amuse-Bouche: Spanish Treats & Steeping Studs",
+      "date": "2026-12-02",
+      "preview": "Plus: Esquire Finds Two Great Vegas Restaurants!",
+      "path": "editions/2026-12-02.html"
+    },
+    {
       "id": "01M87M5PS00CSTTPQW8VZJ1X8F",
       "slug": "2026-11-25",
       "title": "The Amuse-Bouche: Eat. Drink. Shop. Repeat.",
@@ -353,5 +361,5 @@
       "path": "editions/2026-01-28.html"
     }
   ],
-  "updated": "2026-12-12T07:03:56+00:00"
+  "updated": "2026-12-18T18:52:40+00:00"
 }
