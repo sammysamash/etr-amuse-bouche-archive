@@ -1,6 +1,12 @@
 {
   "episodes": [
     {
+      "id": "HIDBlCr7Mu8",
+      "date": "2026-12-18",
+      "title": "The Best (or worst?) Bites of Vegas 2026",
+      "caption": "The Best (or worst?) Bites of Vegas 2026"
+    },
+    {
       "id": "dvF04E4Tx3M",
       "date": "2026-12-11",
       "title": "Big Money, Mediocre Food?",
@@ -319,5 +325,5 @@
       "caption": "Food Trends That Need To Die in 2026"
     }
   ],
-  "updated": "2026-12-12T07:32:21-08:00"
+  "updated": "2026-12-18T22:06:06-08:00"
 }
