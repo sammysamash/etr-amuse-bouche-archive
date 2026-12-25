@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "01M8W0N122JPKYXW6CVRQVR4W6",
+      "slug": "2026-12-09",
+      "title": "The Amuse-Bouche: Rodeo Wrap-Up, Arty's Ramp-Up, Mexican Madness",
+      "date": "2026-12-09",
+      "preview": "Lots of meat, another \"Best of\" list, and some holiday bar pop-ups.",
+      "path": "editions/2026-12-09.html"
+    },
+    {
       "id": "01M8818QBXNMVZB8RHZ9WQC2E7",
       "slug": "2026-12-02",
       "title": "The Amuse-Bouche: Spanish Treats & Steeping Studs",
@@ -361,5 +369,5 @@
       "path": "editions/2026-01-28.html"
     }
   ],
-  "updated": "2026-12-18T18:52:40+00:00"
+  "updated": "2026-12-25T19:49:26+00:00"
 }
